@@ -32,7 +32,7 @@ for L = 1:2
             type = 'Hard turn-on ';  E = 0.5*Vdc*abs(i0)*ton;   nHardOn  = nHardOn  + 1;
         else
             type = 'Hard turn-off';  E = 0.5*Vdc*abs(i0)*toff;  nHardOff = nHardOff + 1;
-            nZeroOn = nZeroOn + 1;            % ?????? ?????? diode ????: zero-current turn-on
+            nZeroOn = nZeroOn + 1;            
         end
         Esw_total = Esw_total + E;  nTrans = nTrans + 1;
         fprintf('t=%.5f s  top gate %s  io_leg=%7.2f A  %s  E=%.3f mJ\n', ...
