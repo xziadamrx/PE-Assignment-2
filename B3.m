@@ -1,4 +1,4 @@
-Ts = 1e-6;                         % ??? sample time ??? To Workspace
+Ts = 1e-6;                         
 N  = length(Idc1);
 t  = (0:N-1)' * Ts;
 
